@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — AI Tool Insights & Breakdowns | AIStack</title>
+<meta name="description" content="Deep dives, comparisons, and honest insights on the best AI tools in 2026. Written by people who actually use them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0A0A0B; --bg2: #111113; --bg3: #18181B; --bg4: #222226;
+  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.13);
+  --text: #F2F0EC; --text2: #9996A0; --text3: #55535D;
+  --accent: #7C6AF7; --accent2: #A89CF9; --accent-dim: rgba(124,106,247,0.12);
+  --green: #34D399; --green-dim: rgba(52,211,153,0.1);
+  --amber: #FBBF24; --red: #F87171;
+  --r: 10px; --r-lg: 16px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+body::before {
+  content: ''; position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0; opacity: 0.5;
+}
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,11,0.85); backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2.5rem; height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--text); text-decoration: none; letter-spacing: -0.02em; }
+.logo span { color: var(--accent2); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.83rem; font-weight: 500; color: var(--text2); text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--text); }
+.nav-cta { background: var(--accent); color: #fff; padding: 8px 18px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; text-decoration: none; transition: opacity 0.2s; }
+.nav-cta:hover { opacity: 0.85; }
+
+/* BLOG HERO */
+.blog-hero {
+  max-width: 1100px; margin: 0 auto; padding: 64px 2.5rem 48px;
+  position: relative;
+}
+.blog-hero::after {
+  content: '';
+  position: absolute; top: 0; right: 0;
+  width: 500px; height: 300px;
+  background: radial-gradient(ellipse at right, rgba(124,106,247,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.blog-eyebrow {
+  font-size: 0.72rem; font-weight: 700;
+  color: var(--accent2); text-transform: uppercase; letter-spacing: 0.1em;
+  margin-bottom: 14px;
+}
+.blog-hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800; letter-spacing: -0.03em;
+  line-height: 1.1; margin-bottom: 16px;
+}
+.blog-hero p { font-size: 1rem; color: var(--text2); max-width: 500px; font-weight: 300; }
+
+/* FILTER BAR */
+.filter-bar {
+  max-width: 1100px; margin: 0 auto; padding: 0 2.5rem 40px;
+  display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+}
+.filter-pill {
+  padding: 7px 18px; border-radius: 20px;
+  font-size: 0.82rem; font-weight: 500;
+  cursor: pointer; text-decoration: none;
+  border: 1px solid var(--border);
+  background: var(--bg3); color: var(--text2);
+  transition: all 0.2s;
+}
+.filter-pill:hover, .filter-pill.active {
+  background: var(--accent-dim); color: var(--accent2);
+  border-color: rgba(124,106,247,0.3);
+}
+
+/* FEATURED POST */
+.featured-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2.5rem 48px; }
+.featured-post {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  text-decoration: none;
+  transition: border-color 0.2s;
+  position: relative;
+}
+.featured-post:hover { border-color: var(--accent); }
+.featured-content { padding: 40px; }
+.featured-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--accent-dim); color: var(--accent2);
+  border: 1px solid rgba(124,106,247,0.25);
+  font-size: 0.72rem; font-weight: 700;
+  padding: 4px 12px; border-radius: 20px;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  margin-bottom: 20px;
+}
+.featured-post h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.6rem; font-weight: 800;
+  letter-spacing: -0.025em; line-height: 1.2;
+  color: var(--text); margin-bottom: 14px;
+}
+.featured-post p { font-size: 0.92rem; color: var(--text2); line-height: 1.7; margin-bottom: 24px; }
+.post-meta { display: flex; align-items: center; gap: 16px; font-size: 0.78rem; color: var(--text3); }
+.post-meta span { display: flex; align-items: center; gap: 5px; }
+.featured-visual {
+  background: linear-gradient(135deg, var(--bg3) 0%, var(--bg4) 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 5rem; position: relative; overflow: hidden;
+}
+.featured-visual::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at center, rgba(124,106,247,0.15) 0%, transparent 70%);
+}
+
+/* BLOG GRID */
+.blog-grid-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2.5rem; }
+.section-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 28px;
+}
+.section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem; font-weight: 700; letter-spacing: -0.02em;
+}
+.see-all {
+  font-size: 0.82rem; color: var(--accent2);
+  text-decoration: none; transition: opacity 0.2s;
+}
+.see-all:hover { opacity: 0.75; }
+
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 48px; }
+
+.blog-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+  display: flex; flex-direction: column;
+}
+.blog-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+.card-visual {
+  height: 140px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem;
+  position: relative; overflow: hidden;
+}
+.card-visual.purple { background: linear-gradient(135deg, #1a1535 0%, #0d0d1a 100%); }
+.card-visual.green { background: linear-gradient(135deg, #0d1f18 0%, #0a0a0b 100%); }
+.card-visual.amber { background: linear-gradient(135deg, #1f1a0d 0%, #0a0a0b 100%); }
+.card-visual.blue { background: linear-gradient(135deg, #0d1520 0%, #0a0a0b 100%); }
+.card-visual.red { background: linear-gradient(135deg, #1f0d0d 0%, #0a0a0b 100%); }
+.card-visual.teal { background: linear-gradient(135deg, #0d1a1f 0%, #0a0a0b 100%); }
+
+.card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+.card-tag {
+  font-size: 0.7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.07em;
+  color: var(--accent2); margin-bottom: 10px;
+}
+.card-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem; font-weight: 700;
+  letter-spacing: -0.02em; line-height: 1.3;
+  color: var(--text); margin-bottom: 10px;
+}
+.card-excerpt { font-size: 0.82rem; color: var(--text3); line-height: 1.6; flex: 1; margin-bottom: 16px; }
+.card-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 14px; border-top: 1px solid var(--border);
+  font-size: 0.75rem; color: var(--text3);
+}
+.card-read { color: var(--accent2); font-weight: 500; }
+
+/* NEWSLETTER */
+.nl-section { max-width: 1100px; margin: 0 auto; padding: 0 2.5rem 80px; }
+.nl-box {
+  background: linear-gradient(135deg, rgba(124,106,247,0.1) 0%, rgba(52,211,153,0.06) 100%);
+  border: 1px solid rgba(124,106,247,0.2);
+  border-radius: var(--r-lg);
+  padding: 48px;
+  display: grid; grid-template-columns: 1fr auto;
+  gap: 40px; align-items: center;
+}
+.nl-box h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem; font-weight: 800;
+  letter-spacing: -0.025em; margin-bottom: 8px;
+}
+.nl-box p { font-size: 0.9rem; color: var(--text2); }
+.nl-form { display: flex; gap: 10px; }
+.nl-input {
+  background: var(--bg3); border: 1px solid var(--border2);
+  color: var(--text); padding: 12px 18px;
+  border-radius: var(--r); font-size: 0.88rem;
+  font-family: 'DM Sans', sans-serif;
+  outline: none; width: 260px;
+  transition: border-color 0.2s;
+}
+.nl-input:focus { border-color: var(--accent); }
+.nl-input::placeholder { color: var(--text3); }
+.nl-btn {
+  background: var(--accent); color: #fff;
+  border: none; padding: 12px 22px;
+  border-radius: var(--r); font-size: 0.88rem;
+  font-weight: 600; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  white-space: nowrap; transition: opacity 0.2s;
+}
+.nl-btn:hover { opacity: 0.85; }
+
+/* POPULAR TAGS */
+.tags-section { max-width: 1100px; margin: 0 auto; padding: 0 2.5rem 48px; }
+.tags-wrap { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.tag {
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text3); padding: 6px 14px;
+  border-radius: 20px; font-size: 0.78rem;
+  text-decoration: none; transition: all 0.2s;
+}
+.tag:hover { color: var(--accent2); border-color: rgba(124,106,247,0.3); background: var(--accent-dim); }
+
+/* FOOTER */
+.aff-disclosure {
+  max-width: 1100px; margin: 0 auto; padding: 16px 2.5rem;
+  font-size: 0.78rem; color: var(--text3);
+  border-top: 1px solid var(--border); line-height: 1.6;
+}
+footer {
+  max-width: 1100px; margin: 0 auto; padding: 24px 2.5rem;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.8rem; color: var(--text3);
+}
+.footer-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--text); text-decoration: none; }
+.footer-logo span { color: var(--accent2); }
+
+@media (max-width: 900px) {
+  .featured-post { grid-template-columns: 1fr; }
+  .featured-visual { height: 180px; }
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+  .nl-box { grid-template-columns: 1fr; }
+  .nl-form { flex-direction: column; }
+  .nl-input { width: 100%; }
+}
+@media (max-width: 600px) {
+  .blog-grid { grid-template-columns: 1fr; }
+  nav { padding: 0 1.25rem; }
+  .nav-links { display: none; }
+  .blog-hero, .filter-bar, .featured-wrap, .blog-grid-wrap, .nl-section, .tags-section { padding-left: 1.25rem; padding-right: 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">AI<span>Stack</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html#tools">All Tools</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+    <li><a href="index.html#compare">Compare</a></li>
+  </ul>
+  <a href="index.html#newsletter" class="nav-cta">Get Weekly Picks →</a>
+</nav>
+
+<!-- HERO -->
+<div class="blog-hero">
+  <div class="blog-eyebrow">✦ AIStack Blog</div>
+  <h1>AI Tool Insights.<br>No Fluff. No Hype.</h1>
+  <p>Deep dives, honest comparisons, and real breakdowns of the AI tools actually worth your money.</p>
+</div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <a href="#" class="filter-pill active">All</a>
+  <a href="#" class="filter-pill">Reviews</a>
+  <a href="#" class="filter-pill">Comparisons</a>
+  <a href="#" class="filter-pill">Guides</a>
+  <a href="#" class="filter-pill">News</a>
+  <a href="#" class="filter-pill">Writing AI</a>
+  <a href="#" class="filter-pill">Coding AI</a>
+  <a href="#" class="filter-pill">Design AI</a>
+</div>
+
+<!-- FEATURED POST -->
+<div class="featured-wrap">
+  <a href="tool-review.html" class="featured-post">
+    <div class="featured-content">
+      <div class="featured-tag">⭐ Featured</div>
+      <h2>Cursor vs VS Code + Copilot: Which Setup Actually Makes You Code Faster?</h2>
+      <p>We spent 60 days building real projects in both setups. The results were not what we expected — and Copilot fans are going to hate this answer.</p>
+      <div class="post-meta">
+        <span>📅 May 2026</span>
+        <span>⏱ 9 min read</span>
+        <span>👁 24,800 views</span>
+      </div>
+    </div>
+    <div class="featured-visual">💻</div>
+  </a>
+</div>
+
+<!-- BLOG GRID -->
+<div class="blog-grid-wrap">
+
+  <div class="section-head">
+    <div class="section-title">Latest Articles</div>
+    <a href="#" class="see-all">View all →</a>
+  </div>
+
+  <div class="blog-grid">
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual purple">🤖</div>
+      <div class="card-body">
+        <div class="card-tag">Comparison</div>
+        <div class="card-title">ChatGPT vs Claude in 2026: Which AI Is Actually Better?</div>
+        <div class="card-excerpt">We ran 50 identical tests across writing, coding, math, and reasoning. The winner surprised us.</div>
+        <div class="card-footer">
+          <span>May 2026 · 7 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual green">✍️</div>
+      <div class="card-body">
+        <div class="card-tag">Review</div>
+        <div class="card-title">Jasper AI Review 2026: Is the $59/mo Price Tag Justified?</div>
+        <div class="card-excerpt">30 days of testing. 200+ outputs. Here's our honest verdict on whether Jasper is worth it.</div>
+        <div class="card-footer">
+          <span>Apr 2026 · 8 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual amber">🎨</div>
+      <div class="card-body">
+        <div class="card-tag">Guide</div>
+        <div class="card-title">Best AI Image Generators in 2026 — Ranked & Tested</div>
+        <div class="card-excerpt">Midjourney, DALL-E 3, Stable Diffusion, Ideogram — we generated 1,000 images and ranked every tool.</div>
+        <div class="card-footer">
+          <span>Apr 2026 · 11 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual blue">🔍</div>
+      <div class="card-body">
+        <div class="card-tag">Review</div>
+        <div class="card-title">Perplexity AI Review: The Google Killer That Actually Delivers</div>
+        <div class="card-excerpt">We used Perplexity as our primary search engine for 30 days. Here's what happened.</div>
+        <div class="card-footer">
+          <span>Mar 2026 · 6 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual red">🚀</div>
+      <div class="card-body">
+        <div class="card-tag">Guide</div>
+        <div class="card-title">10 AI Tools That Will Replace Your $10,000/mo Marketing Agency</div>
+        <div class="card-excerpt">Real tools, real outputs, real savings. This stack costs $200/mo and outperforms most agencies.</div>
+        <div class="card-footer">
+          <span>Mar 2026 · 10 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="tool-review.html" class="blog-card">
+      <div class="card-visual teal">📈</div>
+      <div class="card-body">
+        <div class="card-tag">Comparison</div>
+        <div class="card-title">Copy.ai vs Jasper vs Writesonic: The Definitive 2026 Battle</div>
+        <div class="card-excerpt">Three AI writing tools, one winner. We compared pricing, output quality, and real-world workflows.</div>
+        <div class="card-footer">
+          <span>Feb 2026 · 9 min</span>
+          <span class="card-read">Read →</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- POPULAR TAGS -->
+  <div class="tags-section" style="padding-left:0;padding-right:0">
+    <div class="section-title">Browse by Topic</div>
+    <div class="tags-wrap">
+      <a href="#" class="tag">AI Writing</a>
+      <a href="#" class="tag">AI Coding</a>
+      <a href="#" class="tag">AI Design</a>
+      <a href="#" class="tag">ChatGPT</a>
+      <a href="#" class="tag">Claude</a>
+      <a href="#" class="tag">Cursor</a>
+      <a href="#" class="tag">Midjourney</a>
+      <a href="#" class="tag">Jasper</a>
+      <a href="#" class="tag">Productivity</a>
+      <a href="#" class="tag">SEO</a>
+      <a href="#" class="tag">Automation</a>
+      <a href="#" class="tag">Free Tools</a>
+      <a href="#" class="tag">Comparisons</a>
+      <a href="#" class="tag">2026 Picks</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- NEWSLETTER -->
+<div class="nl-section">
+  <div class="nl-box">
+    <div>
+      <h2>Get the best AI tools, weekly.</h2>
+      <p>Every Friday — 3 new tools reviewed, 1 deep dive, and the week's best deals. Free forever.</p>
+    </div>
+    <div class="nl-form">
+      <input type="email" class="nl-input" placeholder="your@email.com">
+      <button class="nl-btn">Subscribe Free →</button>
+    </div>
+  </div>
+</div>
+
+<div class="aff-disclosure">
+  ⚠️ <strong>Affiliate disclosure:</strong> Some links on this site are affiliate links. If you sign up for a tool through our link, we may earn a commission at no extra cost to you. This never influences our ratings or reviews.
+</div>
+
+<footer>
+  <a href="index.html" class="footer-logo">AI<span>Stack</span></a>
+  <span>© 2026 AIStack · Independent AI tool reviews</span>
+  <span>Built with honest opinions</span>
+</footer>
+
+</body>
+</html>

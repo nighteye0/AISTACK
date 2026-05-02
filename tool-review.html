@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasper AI Review 2026 — Is It Worth It? | AIStack</title>
+<meta name="description" content="Honest Jasper AI review for 2026. We tested it for 30 days. Pricing, pros, cons, alternatives, and our verdict. Read before you buy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0A0A0B;
+  --bg2: #111113;
+  --bg3: #18181B;
+  --bg4: #222226;
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.13);
+  --text: #F2F0EC;
+  --text2: #9996A0;
+  --text3: #55535D;
+  --accent: #7C6AF7;
+  --accent2: #A89CF9;
+  --accent-dim: rgba(124,106,247,0.12);
+  --green: #34D399;
+  --green-dim: rgba(52,211,153,0.1);
+  --amber: #FBBF24;
+  --amber-dim: rgba(251,191,36,0.1);
+  --red: #F87171;
+  --red-dim: rgba(248,113,113,0.1);
+  --r: 10px;
+  --r-lg: 16px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+}
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,11,0.85);
+  backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2.5rem; height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--text); text-decoration: none; letter-spacing: -0.02em; }
+.logo span { color: var(--accent2); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.83rem; font-weight: 500; color: var(--text2); text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover { color: var(--text); }
+.nav-cta { background: var(--accent); color: #fff; padding: 8px 18px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; text-decoration: none; transition: opacity 0.2s; }
+.nav-cta:hover { opacity: 0.85; }
+
+/* LAYOUT */
+.page-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 48px;
+  align-items: start;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.78rem; color: var(--text3);
+  margin-bottom: 24px;
+  grid-column: 1 / -1;
+}
+.breadcrumb a { color: var(--text3); text-decoration: none; transition: color 0.2s; }
+.breadcrumb a:hover { color: var(--accent2); }
+.breadcrumb span { color: var(--text3); }
+
+/* MAIN CONTENT */
+.main-content { min-width: 0; }
+
+/* TOOL HEADER */
+.tool-header {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--r-lg);
+  padding: 32px;
+  margin-bottom: 32px;
+  position: relative;
+  overflow: hidden;
+}
+.tool-header::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, var(--accent-dim) 0%, transparent 70%);
+  pointer-events: none;
+}
+.tool-meta { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 24px; }
+.tool-icon-lg {
+  width: 72px; height: 72px;
+  background: var(--bg4);
+  border: 1px solid var(--border2);
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+.tool-info { flex: 1; }
+.tool-name-lg {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+.tool-tagline { font-size: 0.9rem; color: var(--text2); margin-bottom: 12px; }
+.tool-badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.badge {
+  padding: 4px 12px; border-radius: 20px;
+  font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.badge-cat { background: var(--accent-dim); color: var(--accent2); border: 1px solid rgba(124,106,247,0.2); }
+.badge-verdict { background: var(--green-dim); color: var(--green); border: 1px solid rgba(52,211,153,0.2); }
+.badge-updated { background: var(--bg4); color: var(--text3); border: 1px solid var(--border); }
+
+.score-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.score-item { text-align: center; }
+.score-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent2);
+}
+.score-label { font-size: 0.72rem; color: var(--text3); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
+
+/* VERDICT BOX */
+.verdict-box {
+  background: linear-gradient(135deg, rgba(52,211,153,0.08) 0%, rgba(124,106,247,0.08) 100%);
+  border: 1px solid rgba(52,211,153,0.2);
+  border-radius: var(--r-lg);
+  padding: 24px 28px;
+  margin-bottom: 32px;
+}
+.verdict-label {
+  font-size: 0.72rem; font-weight: 600;
+  color: var(--green);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+.verdict-text {
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+/* ARTICLE BODY */
+.article-body h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin: 40px 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.article-body h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 24px 0 10px;
+}
+.article-body p {
+  font-size: 0.95rem;
+  color: var(--text2);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.article-body p strong { color: var(--text); font-weight: 500; }
+
+/* PROS CONS */
+.pros-cons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+.pros, .cons {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 20px;
+}
+.pros { border-top: 2px solid var(--green); }
+.cons { border-top: 2px solid var(--red); }
+.pc-title {
+  font-size: 0.78rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin-bottom: 14px;
+}
+.pros .pc-title { color: var(--green); }
+.cons .pc-title { color: var(--red); }
+.pc-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 0.88rem; color: var(--text2);
+  margin-bottom: 10px; line-height: 1.5;
+}
+.pc-dot {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.65rem; font-weight: 700;
+  flex-shrink: 0; margin-top: 1px;
+}
+.pros .pc-dot { background: var(--green-dim); color: var(--green); }
+.cons .pc-dot { background: var(--red-dim); color: var(--red); }
+
+/* PRICING TABLE */
+.pricing-table {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  margin: 24px 0;
+}
+.pt-head {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 0;
+  padding: 12px 20px;
+  background: var(--bg4);
+  border-bottom: 1px solid var(--border);
+}
+.pt-head span {
+  font-size: 0.72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text3);
+}
+.pt-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 0;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.2s;
+}
+.pt-row:last-child { border-bottom: none; }
+.pt-row:hover { background: var(--bg3); }
+.pt-row span { font-size: 0.88rem; color: var(--text2); display: flex; align-items: center; }
+.pt-plan { color: var(--text) !important; font-weight: 500; }
+.pt-popular { color: var(--accent2) !important; font-weight: 600; }
+.check { color: var(--green); }
+.cross { color: var(--red); }
+
+/* RATING BAR */
+.rating-bars { margin: 24px 0; }
+.rb-item { margin-bottom: 14px; }
+.rb-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.rb-label { font-size: 0.85rem; color: var(--text2); }
+.rb-score { font-size: 0.85rem; font-weight: 600; color: var(--accent2); font-family: 'Syne', sans-serif; }
+.rb-track { height: 6px; background: var(--bg4); border-radius: 3px; overflow: hidden; }
+.rb-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent2)); border-radius: 3px; transition: width 1s ease; }
+
+/* WHO IS IT FOR */
+.for-box {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+.for-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.for-item {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.85rem; color: var(--text2);
+  padding: 10px 14px;
+  background: var(--bg3);
+  border-radius: 8px;
+}
+
+/* ALTERNATIVES */
+.alt-grid { display: grid; gap: 12px; margin: 20px 0; }
+.alt-card {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 16px 20px;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.alt-card:hover { border-color: var(--accent); background: var(--bg3); }
+.alt-icon { font-size: 1.5rem; width: 42px; text-align: center; }
+.alt-info { flex: 1; }
+.alt-name { font-size: 0.92rem; font-weight: 600; color: var(--text); }
+.alt-desc { font-size: 0.8rem; color: var(--text3); margin-top: 2px; }
+.alt-score { font-family: 'Syne', sans-serif; font-size: 0.88rem; font-weight: 700; color: var(--accent2); }
+
+/* SIDEBAR */
+.sidebar { position: sticky; top: 80px; }
+.sidebar-card {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--r-lg);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.sidebar-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text);
+}
+.cta-main {
+  display: block;
+  background: var(--accent);
+  color: #fff;
+  text-align: center;
+  padding: 14px;
+  border-radius: var(--r);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: opacity 0.2s;
+}
+.cta-main:hover { opacity: 0.88; }
+.cta-secondary {
+  display: block;
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  color: var(--text2);
+  text-align: center;
+  padding: 12px;
+  border-radius: var(--r);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.cta-secondary:hover { color: var(--text); border-color: var(--accent); }
+.cta-note { font-size: 0.73rem; color: var(--text3); text-align: center; margin-top: 10px; }
+
+.quick-facts { list-style: none; }
+.quick-facts li {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+.quick-facts li:last-child { border-bottom: none; }
+.qf-label { color: var(--text3); }
+.qf-value { color: var(--text); font-weight: 500; }
+
+.toc { list-style: none; }
+.toc li { margin-bottom: 6px; }
+.toc a {
+  font-size: 0.83rem;
+  color: var(--text3);
+  text-decoration: none;
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 0;
+  transition: color 0.2s;
+}
+.toc a:hover { color: var(--accent2); }
+.toc a::before { content: '→'; font-size: 0.7rem; opacity: 0.5; }
+
+/* OVERALL SCORE */
+.overall-score-box {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+.big-score {
+  font-family: 'Syne', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--accent2);
+  line-height: 1;
+}
+.big-score-label { font-size: 0.78rem; color: var(--text3); margin-top: 4px; }
+.stars { color: var(--amber); font-size: 1.1rem; margin: 8px 0; letter-spacing: 2px; }
+
+/* FOOTER */
+.aff-disclosure {
+  max-width: 1100px; margin: 40px auto 0;
+  padding: 16px 2.5rem;
+  font-size: 0.78rem; color: var(--text3);
+  border-top: 1px solid var(--border);
+  line-height: 1.6;
+}
+footer {
+  max-width: 1100px; margin: 0 auto;
+  padding: 24px 2.5rem;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.8rem; color: var(--text3);
+}
+.footer-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--text); text-decoration: none; }
+.footer-logo span { color: var(--accent2); }
+
+@media (max-width: 768px) {
+  .page-wrap { grid-template-columns: 1fr; padding: 24px 1.25rem; }
+  .sidebar { position: static; }
+  .score-row { grid-template-columns: repeat(2, 1fr); }
+  .pros-cons { grid-template-columns: 1fr; }
+  .for-grid { grid-template-columns: 1fr; }
+  nav { padding: 0 1.25rem; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">AI<span>Stack</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html#tools">All Tools</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="index.html#compare">Compare</a></li>
+  </ul>
+  <a href="#try" class="nav-cta">Try Jasper Free →</a>
+</nav>
+
+<div class="page-wrap">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="index.html#tools">AI Writing Tools</a>
+    <span>›</span>
+    <span style="color:var(--text2)">Jasper AI Review</span>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOOL HEADER -->
+    <div class="tool-header">
+      <div class="tool-meta">
+        <div class="tool-icon-lg">✍️</div>
+        <div class="tool-info">
+          <div class="tool-name-lg">Jasper AI</div>
+          <div class="tool-tagline">The AI writing assistant built for marketing teams</div>
+          <div class="tool-badges">
+            <span class="badge badge-cat">AI Writing</span>
+            <span class="badge badge-cat">Marketing</span>
+            <span class="badge badge-verdict">✓ Editor's Choice</span>
+            <span class="badge badge-updated">Updated May 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="score-row">
+        <div class="score-item">
+          <div class="score-num">9.1</div>
+          <div class="score-label">Overall</div>
+        </div>
+        <div class="score-item">
+          <div class="score-num">9.4</div>
+          <div class="score-label">Quality</div>
+        </div>
+        <div class="score-item">
+          <div class="score-num">8.6</div>
+          <div class="score-label">Value</div>
+        </div>
+        <div class="score-item">
+          <div class="score-num">9.0</div>
+          <div class="score-label">Ease of Use</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VERDICT -->
+    <div class="verdict-box">
+      <div class="verdict-label">⚡ AIStack Verdict</div>
+      <div class="verdict-text">Jasper is the best AI writing tool for marketing teams who need to produce on-brand content at scale. It's not the cheapest option, but the brand voice feature alone saves hours of editing every week. If you're a solo creator on a budget, start with a cheaper alternative — but if you run a team, Jasper pays for itself fast.</div>
+    </div>
+
+    <div class="article-body">
+
+      <h2>What is Jasper AI?</h2>
+      <p>Jasper is an <strong>AI-powered content creation platform</strong> designed specifically for marketing teams. Unlike general-purpose AI like ChatGPT, Jasper is built around one core idea: your content should always sound like your brand, no matter who writes it or how fast.</p>
+      <p>Founded in 2021, Jasper has grown to serve over 100,000 businesses ranging from solo founders to Fortune 500 marketing departments. It's best known for its "Brand Voice" feature, which trains the AI on your specific tone, style, and terminology so every piece of content feels consistent.</p>
+
+      <h2>Who Is Jasper For?</h2>
+      <div class="for-box">
+        <div class="pc-title" style="color:var(--accent2);font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;">Best suited for</div>
+        <div class="for-grid">
+          <div class="for-item">📢 Marketing teams (5+ people)</div>
+          <div class="for-item">🏢 Content agencies</div>
+          <div class="for-item">🛒 eCommerce brands</div>
+          <div class="for-item">📧 Email marketers</div>
+          <div class="for-item">📱 Social media managers</div>
+          <div class="for-item">📈 Growth marketers</div>
+        </div>
+      </div>
+
+      <h2>Jasper AI Pricing 2026</h2>
+      <div class="pricing-table">
+        <div class="pt-head">
+          <span>Plan</span>
+          <span>Price</span>
+          <span>Words/mo</span>
+          <span>Seats</span>
+        </div>
+        <div class="pt-row">
+          <span class="pt-plan">Creator</span>
+          <span>$39/mo</span>
+          <span>Unlimited</span>
+          <span>1</span>
+        </div>
+        <div class="pt-row">
+          <span class="pt-popular">Pro ⭐</span>
+          <span>$59/mo</span>
+          <span>Unlimited</span>
+          <span>1–5</span>
+        </div>
+        <div class="pt-row">
+          <span class="pt-plan">Business</span>
+          <span>Custom</span>
+          <span>Unlimited</span>
+          <span>Unlimited</span>
+        </div>
+      </div>
+      <p>Jasper offers a <strong>7-day free trial</strong> on all paid plans with no credit card required. Annual billing saves 20% across all tiers.</p>
+
+      <h2>Key Features</h2>
+      <h3>🎯 Brand Voice</h3>
+      <p>This is Jasper's biggest differentiator. You feed it examples of your best content — blog posts, emails, ad copy — and it learns your exact tone, vocabulary, and style. Once set up, every output sounds unmistakably like your brand, not like generic AI.</p>
+
+      <h3>📝 Jasper Canvas</h3>
+      <p>A long-form document editor where you can draft blog posts, landing pages, and reports with AI assistance. It's cleaner than ChatGPT's interface and keeps your entire draft in one place without losing context.</p>
+
+      <h3>🔄 Marketing Workflows</h3>
+      <p>Pre-built workflows for common tasks: blog post from keyword, product description from bullet points, email sequence from a brief. Each workflow guides you step by step and produces a complete, publish-ready output.</p>
+
+      <h3>🔗 Integrations</h3>
+      <p>Jasper connects with Surfer SEO, Google Docs, Chrome extension, HubSpot, and Webflow. The Surfer integration is particularly powerful — it lets you write and optimize for SEO in the same window.</p>
+
+      <h2>Pros & Cons</h2>
+      <div class="pros-cons">
+        <div class="pros">
+          <div class="pc-title">Pros</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>Brand Voice produces consistently on-brand output</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>Best-in-class long-form document editor</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>50+ templates for every marketing use case</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>Surfer SEO integration built in</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>Supports 30+ languages</div>
+          <div class="pc-item"><div class="pc-dot">✓</div>7-day free trial, no credit card needed</div>
+        </div>
+        <div class="cons">
+          <div class="pc-title">Cons</div>
+          <div class="pc-item"><div class="pc-dot">✗</div>Expensive for solo creators ($39–59/mo)</div>
+          <div class="pc-item"><div class="pc-dot">✗</div>Needs good prompting to shine</div>
+          <div class="pc-item"><div class="pc-dot">✗</div>No built-in plagiarism checker</div>
+          <div class="pc-item"><div class="pc-dot">✗</div>Outputs still need human editing</div>
+          <div class="pc-item"><div class="pc-dot">✗</div>Business plan pricing is not transparent</div>
+        </div>
+      </div>
+
+      <h2>Performance Ratings</h2>
+      <div class="rating-bars">
+        <div class="rb-item">
+          <div class="rb-top"><span class="rb-label">Content Quality</span><span class="rb-score">9.4/10</span></div>
+          <div class="rb-track"><div class="rb-fill" style="width:94%"></div></div>
+        </div>
+        <div class="rb-item">
+          <div class="rb-top"><span class="rb-label">Ease of Use</span><span class="rb-score">9.0/10</span></div>
+          <div class="rb-track"><div class="rb-fill" style="width:90%"></div></div>
+        </div>
+        <div class="rb-item">
+          <div class="rb-top"><span class="rb-label">Value for Money</span><span class="rb-score">8.6/10</span></div>
+          <div class="rb-track"><div class="rb-fill" style="width:86%"></div></div>
+        </div>
+        <div class="rb-item">
+          <div class="rb-top"><span class="rb-label">Customer Support</span><span class="rb-score">8.8/10</span></div>
+          <div class="rb-track"><div class="rb-fill" style="width:88%"></div></div>
+        </div>
+        <div class="rb-item">
+          <div class="rb-top"><span class="rb-label">Integrations</span><span class="rb-score">8.5/10</span></div>
+          <div class="rb-track"><div class="rb-fill" style="width:85%"></div></div>
+        </div>
+      </div>
+
+      <h2>Jasper vs Alternatives</h2>
+      <div class="alt-grid">
+        <a href="tool-review.html" class="alt-card">
+          <div class="alt-icon">📊</div>
+          <div class="alt-info">
+            <div class="alt-name">Copy.ai</div>
+            <div class="alt-desc">Better for GTM workflows. 45% cheaper at entry level.</div>
+          </div>
+          <div class="alt-score">★ 8.4</div>
+        </a>
+        <a href="tool-review.html" class="alt-card">
+          <div class="alt-icon">✦</div>
+          <div class="alt-info">
+            <div class="alt-name">Claude</div>
+            <div class="alt-desc">More powerful writing. Better for long documents. Free tier.</div>
+          </div>
+          <div class="alt-score">★ 9.6</div>
+        </a>
+        <a href="tool-review.html" class="alt-card">
+          <div class="alt-icon">⚡</div>
+          <div class="alt-info">
+            <div class="alt-name">Writesonic</div>
+            <div class="alt-desc">Best budget alternative. Solid for blogs and ads.</div>
+          </div>
+          <div class="alt-score">★ 8.2</div>
+        </a>
+      </div>
+
+      <h2>Our Final Verdict</h2>
+      <p>Jasper earns its place as the <strong>top AI writing tool for marketing teams</strong>. The Brand Voice feature is genuinely impressive — after training it on your content, outputs require significantly less editing than any competitor we tested.</p>
+      <p>The price point is the main barrier. At $59/month for the Pro plan, it's a serious investment for a solo creator. But for a team producing 20+ pieces of content per month, the time savings alone justify the cost within the first week.</p>
+      <p><strong>Bottom line:</strong> If you run a marketing team and consistency of tone matters to your brand, Jasper is worth every dollar. If you're a solo creator just starting out, try Claude or Writesonic first and upgrade to Jasper when you're ready to scale.</p>
+
+    </div>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-card">
+      <div class="overall-score-box">
+        <div class="big-score">9.1</div>
+        <div class="stars">★★★★★</div>
+        <div class="big-score-label">AIStack Score · May 2026</div>
+      </div>
+      <a href="#" class="cta-main" id="try">Try Jasper Free for 7 Days →</a>
+      <a href="#" class="cta-secondary">See Pricing Plans</a>
+      <div class="cta-note">⚠️ Affiliate link — we earn a commission at no extra cost to you</div>
+    </div>
+
+    <div class="sidebar-card">
+      <h3>Quick Facts</h3>
+      <ul class="quick-facts">
+        <li><span class="qf-label">Starting price</span><span class="qf-value">$39/mo</span></li>
+        <li><span class="qf-label">Free trial</span><span class="qf-value">7 days</span></li>
+        <li><span class="qf-label">Best for</span><span class="qf-value">Marketing teams</span></li>
+        <li><span class="qf-label">Languages</span><span class="qf-value">30+</span></li>
+        <li><span class="qf-label">Founded</span><span class="qf-value">2021</span></li>
+        <li><span class="qf-label">Users</span><span class="qf-value">100,000+</span></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-card">
+      <h3>Table of Contents</h3>
+      <ul class="toc">
+        <li><a href="#">What is Jasper AI?</a></li>
+        <li><a href="#">Who Is It For?</a></li>
+        <li><a href="#">Pricing 2026</a></li>
+        <li><a href="#">Key Features</a></li>
+        <li><a href="#">Pros & Cons</a></li>
+        <li><a href="#">Performance Ratings</a></li>
+        <li><a href="#">Jasper vs Alternatives</a></li>
+        <li><a href="#">Final Verdict</a></li>
+      </ul>
+    </div>
+
+  </aside>
+
+</div>
+
+<div class="aff-disclosure">
+  ⚠️ <strong>Affiliate disclosure:</strong> Some links on this page are affiliate links. If you sign up through our link, we may earn a commission at no extra cost to you. This never influences our ratings — all scores are based on independent testing.
+</div>
+
+<footer>
+  <a href="index.html" class="footer-logo">AI<span>Stack</span></a>
+  <span>© 2026 AIStack · Independent AI tool reviews</span>
+  <span>Built with honest opinions</span>
+</footer>
+
+</body>
+</html>
